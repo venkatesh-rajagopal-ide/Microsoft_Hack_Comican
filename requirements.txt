@@ -1,0 +1,15 @@
+# Core
+gradio>=6.0.0
+python-dotenv>=1.0.0
+pillow>=10.4.0
+reportlab>=4.0.0
+markdown>=3.5.0
+requests>=2.31.0
+
+# Microsoft Agent Framework
+agent-framework[azure]>=1.0.0rc1
+
+# Azure SDKs
+openai>=1.54.0
+azure-search-documents>=11.6.0
+azure-identity>=1.17.0

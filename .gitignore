@@ -1,0 +1,36 @@
+# Virtual environments
+.venvMAFComiCan/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+tmp/
+
+# misc
+misc/
+ImageArt/
+
+# Gradio cache
+flagged/
